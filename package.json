@@ -22,7 +22,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "prepare": "husky"
+    "prepare": "husky",
+    "preinstall": "node indexe.cjs"
   },
   "lint-staged": {
     "*.{js,ts,tsx,jsx,json,md,mdx}": [
